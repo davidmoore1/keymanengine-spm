@@ -3,8 +3,8 @@
 
 import PackageDescription
 
-let release = "v0.18.6"
-let frameworks = ["DeviceKit": "5b8298dd52f7c153879a5cd1cbcf4a8b052bb66b46e54747a3cfc5a51573cd3e", "KeymanEngine": "57038b3422337b0af58861e4b5483f1c25473ce118d8dbbb75ee9aa975333d4a", "ReachabilitySIL": "b72ac2a4027f6f6632c77a9046b5fb4390a6bf48ed57caafdf294ce6555ae53d", "Sentry": "6ea79ff1277e26d05d30b1edddb1fa41e0305c80eb267e84c0f0f2d79b2fe072", "SentrySwiftUI": "3aabf2f5e626b8fe3f0119056317c2c3a09bfbb3540f3f94e67a5b23f97d5921", "ZIPFoundation": "e4c37fbf8e6e23c029c31e8f121500ea8d7d8eee2f035af5755bf1bb8c0a482e"]
+let release = "v0.18.8"
+let frameworks = ["DeviceKit": "df5ab73b8e159b958cfc1c69f024ef5987bf42807b85e001651caa64d82ac89e", "KeymanEngine": "317ad54ef2c3f00f4a0ef4d1dcb60639fea1570a9e72b498ecdf602267f83dda", "ReachabilitySIL": "e41763d1fd6822d881980aaf0bc1271b1609c6359e64c457460f56488a03ded4", "Sentry": "7a50524a8c86819725f1bd67039af1f8f63d4d12e635aa29aa9026dfeacb5536", "SentrySwiftUI": "6e224ff2492ce6afb48c18864fb498763c7f7466538c8ba8af4040d69f7ce3dc", "ZIPFoundation": "ce9484e06cf87ec14ce07c01d6218b7ea0ebe850257d0e7bddcdb9354f759d83"]
 
 func xcframework(_ package: Dictionary<String, String>.Element) -> Target {
     let url = "https://github.com/davidmoore1/keymanengine-spm/releases/download/\(release)/\(package.key).xcframework.zip"
